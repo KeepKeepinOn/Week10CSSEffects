@@ -1,0 +1,49 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    padding: 38px;
+}
+
+/* Making an image of an apple pulse*/
+.animated-image {
+    width: 300px;
+    border-radius: 10px;
+    animation: pulse 4s infinite ease-out;
+    margin-right: 30px;
+
+}
+
+@keyframes pulse {
+    0% { transform: scale(1);}
+    50% { transform: scale(1.2);}
+    100% { transform: scale(1);}
+}
+
+/*Making a button grow and change color when hovered over*/
+.effect-button:hover {
+    padding: 12px 24px;
+    font-size: 18px;
+    background-color:  rgba(128, 128, 128, 0.142);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: transform .3s ease, background-color .3s ease;
+    margin-left: 20px;
+
+}
+
+.effect-button:hover {
+    transform: scale(1.2);
+    background-color: blueviolet;
+}
+
+/*Making the discussion link(espn) turn gold on hover*/
+.discussion-link:hover {
+    color: #FFA500;
+}
+
+footer { 
+    margin-top: 150px;
+    font-size: 16px;
+}
